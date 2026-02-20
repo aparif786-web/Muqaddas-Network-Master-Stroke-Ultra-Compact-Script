@@ -1,0 +1,1 @@
+# Muqaddas-Network-Master-Stroke-Ultra-Compact-Script
